@@ -21,7 +21,6 @@ from charmhelpers.core.unitdata import kv
 
 from charms.layer import status
 
-
 CACHED_LB_PREFIX = "created_lbs"
 
 # When debugging hooks, for some reason HOME is set to /home/ubuntu, whereas
